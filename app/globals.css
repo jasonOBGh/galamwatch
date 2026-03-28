@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --c-earth: #b87d35;
+  --c-river: #1a6fa8;
+  --c-danger: #c0392b;
+  --c-warn: #d4841a;
+  --c-safe: #27ae60;
+  --bg: #0e0b08;
+  --surface: #1a1510;
+  --surface2: #221d16;
+  --border: rgba(180,130,60,0.15);
+  --text: #f0e8d8;
+  --text-muted: #8a7a62;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Syne', sans-serif;
+}
+
+/* Leaflet dark map override */
+.leaflet-container {
+  background: #1a1510 !important;
+  border-radius: 12px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
